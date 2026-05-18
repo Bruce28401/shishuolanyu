@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>我的主页 - 山水印染</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "indigo-dye": "#1E3A8A",
+                        "indigo-deep": "#0F2156",
+                        "indigo-soft": "#4F6DA3",
+                        "indigo-pale": "#E0E7FF",
+                        "beige-bg": "#FDFBF7",
+                        "beige-dark": "#F2EFE9",
+                        "earth-brown": "#5D4037",
+                        "accent-rust": "#A94442",
+                        "ink-black": "#2C3E50",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["Noto Serif SC", "serif"],
+                    },
+                    backgroundImage: {
+                        'texture-pattern': "url('https://www.transparenttextures.com/patterns/shattered-island.png')",
+                        'paper-texture': "url('https://www.transparenttextures.com/patterns/cream-paper.png')",
+                    },
+                    animation: {
+                        'float-slow': 'float 6s ease-in-out infinite',
+                        'wave-slow': 'wave 8s ease-in-out infinite alternate',
+                        'wave-slower': 'wave 12s ease-in-out infinite alternate-reverse',
+                        'ink-pulse': 'inkPulse 3s infinite',
+                        'bounce-slight': 'bounceSlight 2s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-5px)' },
+                            '100%': { transform: 'translateY(0px)' },
+                        },
+                        wave: {
+                            '0%': { transform: 'translateX(0) scale(1)' },
+                            '100%': { transform: 'translateX(-2%) scale(1.02)' },
+                        },
+                        inkPulse: {
+                            '0%, 100%': { transform: 'scale(1)', opacity: '1' },
+                            '50%': { transform: 'scale(1.1)', opacity: '0.8' },
+                        },
+                        bounceSlight: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-3px)' },
+                        }
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+    .material-symbols-outlined.filled {
+        font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .clip-brush {
+        clip-path: polygon(2% 10%, 98% 2%, 100% 90%, 95% 98%, 5% 95%, 0% 15%);
+    }.ink-ripple {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0);
+        width: 150%;
+        padding-bottom: 150%;border-radius: 50%;
+        background: radial-gradient(circle, rgba(30, 58, 138, 0.15) 0%, rgba(30, 58, 138, 0) 70%);
+        opacity: 0;
+        pointer-events: none;
+        transition: transform 0s, opacity 0s;
+        z-index: 0;
+    }
+    .group:active .ink-ripple {
+        transform: translate(-50%, -50%) scale(2);
+        opacity: 1;
+        transition: transform 0.6s ease-out, opacity 0.8s ease-out;
+    }.text-shadow-sm {
+        text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-beige-bg text-slate-800 font-display antialiased bg-paper-texture">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-32">
+<div class="relative pt-12 pb-24 overflow-hidden">
+<div class="absolute top-[-50px] right-[-50px] w-64 h-64 bg-indigo-100 rounded-full blur-3xl opacity-60 mix-blend-multiply animate-float-slow"></div>
+<div class="absolute top-[20px] left-[-30px] w-48 h-48 bg-gray-200 rounded-full blur-3xl opacity-50 mix-blend-multiply animate-float-slow" style="animation-delay: 2s;"></div>
+<div class="relative z-30 px-6 flex justify-between items-center mb-6">
+<button class="p-2 rounded-full text-indigo-900/80 hover:bg-indigo-50/50 transition-colors active:scale-95">
+<span class="material-symbols-outlined">qr_code_scanner</span>
+</button>
+<button class="p-2 rounded-full text-indigo-900/80 hover:bg-indigo-50/50 transition-colors relative active:scale-95 group">
+<span class="material-symbols-outlined transition-transform group-hover:rotate-12">notifications</span>
+<span class="absolute top-2.5 right-2.5 w-2 h-2 bg-accent-rust rounded-full animate-pulse"></span>
+</button>
+</div>
+<div class="relative z-20 flex flex-col items-center justify-center text-center gap-3">
+<div class="relative group cursor-pointer">
+<div class="h-24 w-24 rounded-full p-1 bg-white shadow-xl shadow-indigo-100/50 relative z-10 border border-indigo-50 transition-transform duration-500 group-hover:scale-105">
+<img alt="User Avatar" class="h-full w-full rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEnFvuUgFkOCokWKVfjthC0yJcRPMhaclwqQnCuFG2xVTlECTvrXNFBh69chRksd6guu2Un-zEiGzLgh-iWMpyNUxXGUDFGWeOE2KuSmz46DxcGLprS7OFQhIOSsj9BWEckR-iBH6WouBOpSs4bWpdKWtr4K_Qy4N1NoYm-Qdr1mRv0TUWh-RoRTg4ycqB-EeNNq2eI9tJq8AXQnG4H9VvLCg1s8BrgpFSOddJlYRSAJEvsXuVlxCgDOfRVMbEloyPxZ06FY5sZyYU"/>
+</div>
+<div class="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-accent-rust text-white text-[11px] font-serif font-medium px-3 py-0.5 shadow-md z-20 whitespace-nowrap border border-white/20 tracking-widest" style="clip-path: polygon(10% 0, 100% 0, 92% 100%, 8% 100%);">
+                            LV.5 匠人
+                       </div>
+</div>
+<div class="flex flex-col items-center mt-3">
+<h2 class="text-2xl font-bold font-serif text-indigo-deep tracking-[0.15em] flex items-center gap-2">
+                            蓝染行者
+                            <button class="opacity-40 hover:opacity-100 transition-opacity p-1"><span class="material-symbols-outlined text-sm">edit_square</span></button>
+</h2>
+<p class="text-indigo-900/60 text-xs font-serif mt-1 tracking-[0.2em]">草木染心，青出于蓝而胜于蓝</p>
+</div>
+<div class="flex gap-10 mt-3 opacity-90">
+<div class="flex flex-col items-center cursor-pointer active:scale-95 transition-transform">
+<span class="font-serif font-bold text-xl text-indigo-900">1,208</span>
+<span class="text-[10px] text-indigo-400 font-serif tracking-widest mt-0.5">积分</span>
+</div>
+<div class="w-px h-8 bg-indigo-200/60 mt-0.5"></div>
+<div class="flex flex-col items-center cursor-pointer active:scale-95 transition-transform">
+<span class="font-serif font-bold text-xl text-indigo-900">3</span>
+<span class="text-[10px] text-indigo-400 font-serif tracking-widest mt-0.5">优惠券</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full z-10 pointer-events-none overflow-hidden h-40">
+<div class="absolute bottom-0 w-full h-32 bg-indigo-dye mix-blend-multiply opacity-10 blur-2xl animate-pulse" style="clip-path: ellipse(70% 50% at 50% 100%); animation-duration: 4s;"></div>
+<div class="absolute bottom-[-5px] w-[110%] -left-[5%] h-auto opacity-40 text-indigo-200 animate-wave-slower">
+<svg class="w-full h-auto block" viewBox="0 0 1440 320">
+<path d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,213.3C672,224,768,224,864,202.7C960,181,1056,139,1152,133.3C1248,128,1344,160,1392,176L1440,192V320H1392C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320H0Z" fill="currentColor"></path>
+</svg>
+</div>
+<div class="absolute bottom-0 w-[105%] -left-[2.5%] h-auto opacity-90 text-indigo-900 animate-wave-slow">
+<svg class="w-full h-auto block" viewBox="0 0 1440 320">
+<path d="M0,256L48,229.3C96,203,192,149,288,154.7C384,160,480,224,576,234.7C672,245,768,203,864,186.7C960,171,1056,181,1152,197.3C1248,213,1344,235,1392,245.3L1440,256V320H1392C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320H0Z" fill="url(#inkGradient)" fill-opacity="0.15"></path>
+<defs>
+<linearGradient id="inkGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:currentColor;stop-opacity:0.2"></stop>
+<stop offset="100%" style="stop-color:currentColor;stop-opacity:1"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+</div>
+</div>
+<div class="px-5 -mt-12 relative z-20">
+<div class="grid grid-cols-2 gap-3">
+<div class="group col-span-1 h-36 bg-indigo-900 rounded-sm p-5 relative overflow-hidden active:scale-[0.98] transition-all duration-300 shadow-lg shadow-indigo-900/20">
+<div class="ink-ripple"></div>
+<div class="absolute inset-0 opacity-30 bg-texture-pattern mix-blend-overlay"></div>
+<div class="absolute -right-6 -bottom-6 w-24 h-24 bg-indigo-600/50 rounded-full blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500"></div>
+<div class="relative z-10 flex flex-col justify-between h-full">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-white/95 text-3xl font-light">local_shipping</span>
+<div class="flex items-center gap-1 bg-indigo-800/80 px-2 py-0.5 rounded-full border border-indigo-700/50 backdrop-blur-sm">
+<div class="w-1.5 h-1.5 bg-accent-rust rounded-full animate-ping absolute"></div>
+<div class="w-1.5 h-1.5 bg-accent-rust rounded-full relative"></div>
+<span class="text-[9px] text-indigo-100 font-serif">运输中</span>
+</div>
+</div>
+<div>
+<span class="block text-white font-serif text-lg tracking-[0.15em] font-bold text-shadow-sm">我的订单</span>
+<span class="text-indigo-200/60 text-[10px] uppercase tracking-wider font-sans mt-0.5">Orders</span>
+</div>
+</div>
+</div>
+<div class="group col-span-1 h-36 bg-[#FDFBF7] rounded-sm p-5 relative overflow-hidden active:scale-[0.98] transition-all duration-300 shadow-md border-b-2 border-r-2 border-indigo-100/50">
+<div class="ink-ripple bg-indigo-100"></div>
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(#4F6DA3_1px,transparent_1px)] [background-size:12px_12px]"></div>
+<div class="relative z-10 flex flex-col justify-between h-full">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-indigo-900 text-3xl font-light">shopping_bag</span>
+<div class="w-5 h-5 bg-accent-rust text-white text-[10px] font-bold font-serif flex items-center justify-center rounded-full shadow-sm transform group-hover:scale-110 transition-transform">
+                                    2
+                                </div>
+</div>
+<div>
+<span class="block text-indigo-900 font-serif text-lg tracking-[0.15em] font-bold">购物车</span>
+<span class="text-indigo-400 text-[10px] uppercase tracking-wider font-sans mt-0.5">Cart</span>
+</div>
+</div>
+</div>
+<div class="group col-span-1 h-32 bg-gradient-to-br from-indigo-600 to-indigo-800 rounded-sm p-4 relative overflow-hidden active:scale-[0.98] transition-transform shadow-md">
+<div class="ink-ripple"></div>
+<div class="absolute top-0 right-0 w-24 h-full bg-white/5 skew-x-12 transform origin-bottom transition-transform duration-700 group-hover:skew-x-6"></div>
+<div class="relative z-10 flex flex-col justify-between h-full">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-indigo-100 text-2xl font-light">favorite</span>
+<span class="bg-white/10 text-white px-1.5 py-0.5 rounded text-[10px] font-serif backdrop-blur-sm">12</span>
+</div>
+<div>
+<span class="block text-white font-serif text-base tracking-wide font-bold">我的收藏</span>
+<span class="text-indigo-200 text-[9px] uppercase tracking-wider mt-0.5">Favorites</span>
+</div>
+</div>
+</div>
+<div class="group col-span-1 h-32 bg-[#F2EFE9] rounded-sm p-4 relative overflow-hidden active:scale-[0.98] transition-transform border border-indigo-900/5 shadow-sm">
+<div class="ink-ripple bg-indigo-200/20"></div>
+<div class="absolute -bottom-6 -right-6 text-indigo-900/5 rotate-12 transition-transform duration-500 group-hover:rotate-0">
+<span class="material-symbols-outlined text-9xl">auto_stories</span>
+</div>
+<div class="relative z-10 flex flex-col justify-between h-full">
+<span class="material-symbols-outlined text-indigo-900 text-2xl font-light">auto_stories</span>
+<div>
+<span class="block text-indigo-900 font-serif text-base tracking-wide font-bold">我的课程</span>
+<span class="text-indigo-500 text-[9px] uppercase tracking-wider mt-0.5">Courses</span>
+</div>
+</div>
+</div>
+<div class="group col-span-1 h-28 bg-[#2C3E50] rounded-sm p-4 relative overflow-hidden active:scale-[0.98] transition-transform shadow-md">
+<div class="ink-ripple"></div>
+<div class="absolute inset-0 bg-indigo-dye opacity-30 mix-blend-overlay"></div>
+<div class="relative z-10 flex items-center justify-between h-full">
+<div class="flex flex-col">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="block text-white font-serif text-base tracking-wide font-bold">我的作业</span>
+<span class="w-2 h-2 rounded-full bg-accent-rust animate-pulse"></span>
+</div>
+<span class="text-gray-400 text-[9px] uppercase">Homework</span>
+</div>
+<span class="material-symbols-outlined text-white/80 text-3xl font-light group-hover:-rotate-12 transition-transform duration-300">draw</span>
+</div>
+<div class="absolute top-0 right-0 w-0 h-0 border-t-[24px] border-r-[24px] border-t-transparent border-r-accent-rust/90">
+<span class="absolute top-[-22px] right-[-22px] text-white text-[8px] font-bold rotate-45">+</span>
+</div>
+</div>
+<div class="group col-span-1 h-28 bg-white rounded-sm p-4 relative overflow-hidden active:scale-[0.98] transition-transform border border-gray-100 shadow-sm">
+<div class="ink-ripple bg-indigo-50"></div>
+<div class="relative z-10 flex items-center justify-between h-full">
+<div class="relative">
+<span class="material-symbols-outlined text-indigo-400 text-3xl font-light group-hover:text-indigo-600 transition-colors">mail</span>
+<span class="absolute -top-1.5 -right-1.5 flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-600 opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-indigo-600 border-2 border-white"></span>
+</span>
+</div>
+<div class="text-right">
+<span class="block text-indigo-900 font-serif text-base tracking-wide font-bold">消息中心</span>
+<span class="text-indigo-300 text-[9px] uppercase mt-0.5">Messages</span>
+</div>
+</div>
+</div>
+<div class="group col-span-1 bg-indigo-50/40 rounded-sm p-3 flex flex-col justify-center gap-1 relative overflow-hidden active:scale-[0.98] transition-transform border border-indigo-100/50">
+<div class="ink-ripple bg-indigo-200/30"></div>
+<span class="material-symbols-outlined text-indigo-600 text-xl group-hover:animate-bounce-slight">location_on</span>
+<span class="text-indigo-900 font-serif text-sm font-medium">地址管理</span>
+</div>
+<div class="group col-span-1 bg-indigo-50/40 rounded-sm p-3 flex flex-col justify-center gap-1 relative overflow-hidden active:scale-[0.98] transition-transform border border-indigo-100/50">
+<div class="ink-ripple bg-indigo-200/30"></div>
+<span class="material-symbols-outlined text-indigo-500 text-xl group-hover:rotate-45 transition-transform duration-500">settings</span>
+<span class="text-indigo-900 font-serif text-sm font-medium">设置</span>
+</div>
+</div>
+</div>
+<div class="px-6 mt-6 mb-6">
+<button class="w-full relative group active:scale-[0.99] transition-all duration-150 cursor-pointer h-16 flex items-center justify-center">
+<div class="absolute inset-0 bg-indigo-900 clip-brush shadow-xl opacity-90 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute inset-0 bg-texture-pattern opacity-10 mix-blend-overlay clip-brush transition-all duration-200 group-active:bg-[position:2px_2px]"></div>
+<div class="relative z-10 flex items-center justify-center gap-2 text-beige-bg">
+<span class="material-symbols-outlined text-xl">support_agent</span>
+<span class="font-serif text-lg tracking-[0.3em] font-bold">联系客服</span>
+</div>
+</button>
+</div>
+<div class="fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-xl border-t border-indigo-50 px-6 py-2 flex items-center justify-between z-50 pb-8 safe-area-bottom shadow-[0_-5px_25px_-5px_rgba(30,58,138,0.08)]">
+<button class="flex flex-col items-center justify-center gap-1 w-12 text-gray-400 hover:text-indigo-dye transition-colors group">
+<span class="material-symbols-outlined text-2xl font-light group-hover:-translate-y-0.5 transition-transform">home</span>
+<span class="text-[10px] font-medium font-serif scale-90">首页</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-12 text-gray-400 hover:text-indigo-dye transition-colors group">
+<span class="material-symbols-outlined text-2xl font-light group-hover:-translate-y-0.5 transition-transform">explore</span>
+<span class="text-[10px] font-medium font-serif scale-90">探索</span>
+</button>
+<button class="relative -top-6 bg-indigo-dye text-white h-14 w-14 rounded-full shadow-lg shadow-indigo-dye/30 flex items-center justify-center transform transition-transform active:scale-90 border-4 border-beige-bg ring-1 ring-indigo-50 group hover:shadow-indigo-dye/50">
+<span class="material-symbols-outlined text-3xl font-light group-hover:rotate-90 transition-transform duration-300">add</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-12 text-gray-400 hover:text-indigo-dye transition-colors group">
+<span class="material-symbols-outlined text-2xl font-light group-hover:-translate-y-0.5 transition-transform">storefront</span>
+<span class="text-[10px] font-medium font-serif scale-90">市集</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-12 text-indigo-dye transition-colors">
+<span class="material-symbols-outlined filled text-2xl drop-shadow-sm">person</span>
+<span class="text-[10px] font-bold font-serif scale-90">我的</span>
+</button>
+</div>
+</div>
+
+</body></html>

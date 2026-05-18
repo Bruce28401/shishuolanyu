@@ -1,0 +1,7 @@
+{
+  "name": "世说蓝语 - Indigo Story",
+  "description": "一个专注于蓝染非遗文化的传承与创新平台，结合AI技术探索千年染艺之美。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

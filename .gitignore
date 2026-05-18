@@ -1,0 +1,48 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.next-dev.out.log
+.next-dev.err.log
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.vscode/extensions.json
+
+# archived generated artifacts
+_trash/**/generated-artifacts/
+
+# local-only thesis / writing workspace
+/_trash/论文写作部分/
+/_trash/提醒一下这个文件夹应该不用上传.txt
+
+# local-only media/source directories
+/整理后课堂实践作品/
+/游戏素材/
+/课程视频及商品素材/
+# local-only article image drafts
+/_trash/图片素材/
+
+# local-only runtime/source image cache
+/local-storage/

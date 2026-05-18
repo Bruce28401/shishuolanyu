@@ -1,0 +1,65 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="304" y1="140" x2="1210" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FAFD" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#EFF4F9" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#214A76"/>
+      <stop offset="1" stop-color="#6D8FB1"/>
+    </linearGradient>
+    <filter id="shadow" x="226" y="102" width="1150" height="724" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="22"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.129412 0 0 0 0 0.286275 0 0 0 0 0.462745 0 0 0 0.18 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+    <clipPath id="pageClip">
+      <rect width="1600" height="900" rx="0" fill="white"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pageClip)">
+    <image href="../../public/home-backgrounds/home-page-full-01.jpg" x="0" y="0" width="1600" height="900" preserveAspectRatio="xMidYMid slice"/>
+    <rect x="0" y="0" width="1600" height="900" fill="#0E2942" fill-opacity="0.18"/>
+    <rect x="0" y="0" width="1600" height="900" fill="url(#line)" fill-opacity="0.08"/>
+
+    <circle cx="1420" cy="112" r="164" stroke="#F4F8FC" stroke-opacity="0.42" stroke-width="1.5"/>
+    <circle cx="1496" cy="176" r="248" stroke="#DCE7F2" stroke-opacity="0.26" stroke-width="1"/>
+    <circle cx="122" cy="778" r="188" stroke="#F4F8FC" stroke-opacity="0.34" stroke-width="1.5"/>
+
+    <g filter="url(#shadow)">
+      <rect x="270" y="124" width="1060" height="636" rx="28" fill="url(#panel)"/>
+      <rect x="270.75" y="124.75" width="1058.5" height="634.5" rx="27.25" stroke="#D1DDE8" stroke-width="1.5"/>
+    </g>
+
+    <rect x="332" y="182" width="116" height="4" rx="2" fill="#214A76"/>
+    <text x="332" y="230" fill="#214A76" font-size="30" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif" letter-spacing="1.5">GRADUATION PROJECT DEFENSE</text>
+
+    <text x="332" y="342" fill="#12375D" font-size="66" font-weight="700" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">蓝染文化 App“世说蓝语”</text>
+    <text x="332" y="426" fill="#12375D" font-size="66" font-weight="700" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">的设计与实现</text>
+
+    <text x="336" y="506" fill="#516C87" font-size="28" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">以“学、购、创、用”的数字化闭环重构蓝染文化传播体验</text>
+
+    <line x1="334" y1="564" x2="926" y2="564" stroke="#C7D4E0" stroke-width="1.5"/>
+
+    <text x="336" y="624" fill="#294C71" font-size="26" font-weight="700" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">毕业设计答辩</text>
+    <text x="336" y="674" fill="#58748F" font-size="22" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">答辩人：你的姓名</text>
+    <text x="336" y="716" fill="#58748F" font-size="22" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">专业方向：艺术与科技</text>
+
+    <text x="760" y="674" fill="#58748F" font-size="22" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">指导教师：你的指导老师</text>
+    <text x="760" y="716" fill="#58748F" font-size="22" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">答辩时间：2026 年 5 月</text>
+
+    <rect x="1108" y="190" width="146" height="146" rx="28" fill="#F7FBFF" stroke="#D6E1EB" stroke-width="1.5"/>
+    <image href="../../public/brand/ssly-logo-transparent.png" x="1126" y="208" width="110" height="110" preserveAspectRatio="xMidYMid meet"/>
+
+    <rect x="1054" y="560" width="210" height="68" rx="34" fill="#163C63"/>
+    <text x="1159" y="603" text-anchor="middle" fill="#F7FAFD" font-size="24" font-weight="700" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">世说蓝语</text>
+
+    <text x="1188" y="710" text-anchor="middle" fill="#45617D" font-size="18" font-family="'Microsoft YaHei UI', 'PingFang SC', sans-serif">Indigo Culture Mobile App</text>
+  </g>
+</svg>
